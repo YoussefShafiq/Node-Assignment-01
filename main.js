@@ -70,7 +70,7 @@ function arrayOfStringLengths(arr) {
 
 // Q8: Write a function that checks if a number is divisible by 3 and 5. (0.5 Grade)
 function divisibleBy3And5(num) {
-    return (!(num % 3) && !(num % 5)) ? "divisible by both" : "divisible by none"
+    return (!(num % 3) && !(num % 5)) ? "divisible by both" : "not divisible by both"
 }
 // console.log(divisibleBy3And5(15));
 
